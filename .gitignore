@@ -1,0 +1,25 @@
+# Environnements
+env/
+venv/
+.venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Données & résultats
+data/
+embeddings/
+conversations/
+
+# Secrets
+.env
+*.json
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store

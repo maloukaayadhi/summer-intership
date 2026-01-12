@@ -1,0 +1,6 @@
+streamlit
+pypdf
+faiss-cpu
+sentence-transformers
+llama-cpp-python
+python-dotenv
